@@ -1,5 +1,7 @@
 # 123offerte.it MCP: Italian offers for your AI assistant
 
+[![123offerte.it MCP connector](https://glama.ai/mcp/connectors/it.123offerte/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/it.123offerte/mcp)
+
 Italian mobile, internet, bank account, card, loan and energy offers, with conditions and links.
 
 A free, read-only [Model Context Protocol](https://modelcontextprotocol.io) server over the
